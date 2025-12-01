@@ -1,0 +1,100 @@
+[22-Jan-2018 16:31:27 Asia/Calcutta] PHP Fatal error:  Uncaught Error: Class 'ZipArchive' not found in /home/cancrm1/public_html/phoneup/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php:220
+Stack trace:
+#0 /home/cancrm1/public_html/phoneup/excelReports/allcallexcel.php(283): PHPExcel_Writer_Excel2007->save('/tmp/phpxltmpyV...')
+#1 {main}
+  thrown in /home/cancrm1/public_html/phoneup/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php on line 220
+[22-Jan-2018 16:31:44 Asia/Calcutta] PHP Fatal error:  Uncaught Error: Class 'ZipArchive' not found in /home/cancrm1/public_html/phoneup/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php:220
+Stack trace:
+#0 /home/cancrm1/public_html/phoneup/excelReports/partconsumeexcel.php(214): PHPExcel_Writer_Excel2007->save('/tmp/phpxltmpQp...')
+#1 {main}
+  thrown in /home/cancrm1/public_html/phoneup/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php on line 220
+[22-Jan-2018 16:35:39 Asia/Calcutta] PHP Fatal error:  Uncaught Error: Class 'ZipArchive' not found in /home/cancrm1/public_html/phoneup/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php:220
+Stack trace:
+#0 /home/cancrm1/public_html/phoneup/excelReports/partyledger_excel.php(108): PHPExcel_Writer_Excel2007->save('/tmp/phpxltmph9...')
+#1 {main}
+  thrown in /home/cancrm1/public_html/phoneup/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php on line 220
+[22-Jan-2018 16:38:41 Asia/Calcutta] PHP Fatal error:  Uncaught Error: Class 'ZipArchive' not found in /home/cancrm1/public_html/phoneup/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php:220
+Stack trace:
+#0 /home/cancrm1/public_html/phoneup/excelReports/partyledger_excel.php(108): PHPExcel_Writer_Excel2007->save('/tmp/phpxltmpVt...')
+#1 {main}
+  thrown in /home/cancrm1/public_html/phoneup/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php on line 220
+[22-Jan-2018 16:40:20 Asia/Calcutta] PHP Fatal error:  Uncaught Error: Class 'ZipArchive' not found in /home/cancrm1/public_html/phoneup/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php:220
+Stack trace:
+#0 /home/cancrm1/public_html/phoneup/excelReports/partyledger_excel.php(108): PHPExcel_Writer_Excel2007->save('/tmp/phpxltmpc6...')
+#1 {main}
+  thrown in /home/cancrm1/public_html/phoneup/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php on line 220
+[22-Jan-2018 16:41:06 Asia/Calcutta] PHP Fatal error:  Uncaught Error: Class 'PHPExcel' not found in /home/cancrm1/public_html/phoneup/excelReports/partyledger_excel.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/cancrm1/public_html/phoneup/excelReports/partyledger_excel.php on line 30
+[22-Jan-2018 16:43:10 Asia/Calcutta] PHP Fatal error:  Uncaught Error: Class 'PHPExcel' not found in /home/cancrm1/public_html/phoneup/excelReports/partyledger_excel.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/cancrm1/public_html/phoneup/excelReports/partyledger_excel.php on line 30
+[22-Jan-2018 16:43:14 Asia/Calcutta] PHP Fatal error:  Uncaught Error: Class 'PHPExcel' not found in /home/cancrm1/public_html/phoneup/excelReports/partyledger_excel.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/cancrm1/public_html/phoneup/excelReports/partyledger_excel.php on line 30
+[22-Jan-2018 16:43:16 Asia/Calcutta] PHP Fatal error:  Uncaught Error: Class 'PHPExcel' not found in /home/cancrm1/public_html/phoneup/excelReports/partyledger_excel.php:30
+Stack trace:
+#0 {main}
+  thrown in /home/cancrm1/public_html/phoneup/excelReports/partyledger_excel.php on line 30
+[22-Jan-2018 16:43:50 Asia/Calcutta] PHP Fatal error:  Uncaught Error: Class 'ZipArchive' not found in /home/cancrm1/public_html/phoneup/excelReports/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php:220
+Stack trace:
+#0 /home/cancrm1/public_html/phoneup/excelReports/partyledger_excel.php(108): PHPExcel_Writer_Excel2007->save('/tmp/phpxltmpwG...')
+#1 {main}
+  thrown in /home/cancrm1/public_html/phoneup/excelReports/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php on line 220
+[22-Jan-2018 16:43:54 Asia/Calcutta] PHP Fatal error:  Uncaught Error: Class 'ZipArchive' not found in /home/cancrm1/public_html/phoneup/excelReports/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php:220
+Stack trace:
+#0 /home/cancrm1/public_html/phoneup/excelReports/partyledger_excel.php(108): PHPExcel_Writer_Excel2007->save('/tmp/phpxltmp9H...')
+#1 {main}
+  thrown in /home/cancrm1/public_html/phoneup/excelReports/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php on line 220
+[22-Jan-2018 16:45:01 Asia/Calcutta] PHP Fatal error:  Uncaught Error: Class 'ZipArchive' not found in /home/cancrm1/public_html/phoneup/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php:220
+Stack trace:
+#0 /home/cancrm1/public_html/phoneup/excelReports/allcallexcel.php(283): PHPExcel_Writer_Excel2007->save('/tmp/phpxltmpTo...')
+#1 {main}
+  thrown in /home/cancrm1/public_html/phoneup/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php on line 220
+[22-Jan-2018 16:46:55 Asia/Calcutta] PHP Fatal error:  Uncaught Error: Class 'ZipArchive' not found in /home/cancrm1/public_html/phoneup/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php:220
+Stack trace:
+#0 /home/cancrm1/public_html/phoneup/excelReports/allcallexcel.php(283): PHPExcel_Writer_Excel2007->save('/tmp/phpxltmpum...')
+#1 {main}
+  thrown in /home/cancrm1/public_html/phoneup/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php on line 220
+[22-Jan-2018 16:47:49 Asia/Calcutta] PHP Fatal error:  Uncaught Error: Class 'ZipArchive' not found in /home/cancrm1/public_html/phoneup/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php:220
+Stack trace:
+#0 /home/cancrm1/public_html/phoneup/excelReports/allcallexcel.php(283): PHPExcel_Writer_Excel2007->save('/tmp/phpxltmpIb...')
+#1 {main}
+  thrown in /home/cancrm1/public_html/phoneup/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php on line 220
+[22-Jan-2018 16:47:56 Asia/Calcutta] PHP Fatal error:  Uncaught Error: Class 'ZipArchive' not found in /home/cancrm1/public_html/phoneup/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php:220
+Stack trace:
+#0 /home/cancrm1/public_html/phoneup/excelReports/allcallexcel.php(283): PHPExcel_Writer_Excel2007->save('/tmp/phpxltmp7v...')
+#1 {main}
+  thrown in /home/cancrm1/public_html/phoneup/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php on line 220
+[22-Jan-2018 16:49:27 Asia/Calcutta] PHP Fatal error:  Uncaught Error: Class 'ZipArchive' not found in /home/cancrm1/public_html/phoneup/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php:220
+Stack trace:
+#0 /home/cancrm1/public_html/phoneup/excelReports/allcallexcel.php(283): PHPExcel_Writer_Excel2007->save('/tmp/phpxltmpmU...')
+#1 {main}
+  thrown in /home/cancrm1/public_html/phoneup/ExcelExportAPI/Classes/PHPExcel/Writer/Excel2007.php on line 220
+[22-Jan-2018 16:49:51 Asia/Calcutta] PHP Warning:  require_once(/home/cancrm1/public_html/phoneup/excelReports../ExcelExportAPI/Classes/PHPExcel.php): failed to open stream: No such file or directory in /home/cancrm1/public_html/phoneup/excelReports/allcallexcel.php on line 86
+[22-Jan-2018 16:49:51 Asia/Calcutta] PHP Fatal error:  require_once(): Failed opening required '/home/cancrm1/public_html/phoneup/excelReports../ExcelExportAPI/Classes/PHPExcel.php' (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/cancrm1/public_html/phoneup/excelReports/allcallexcel.php on line 86
+[22-Jan-2018 16:50:08 Asia/Calcutta] PHP Warning:  require_once(/home/cancrm1/public_html/phoneup/excelReports../ExcelExportAPI/Classes/PHPExcel.php): failed to open stream: No such file or directory in /home/cancrm1/public_html/phoneup/excelReports/allcallexcel.php on line 86
+[22-Jan-2018 16:50:08 Asia/Calcutta] PHP Fatal error:  require_once(): Failed opening required '/home/cancrm1/public_html/phoneup/excelReports../ExcelExportAPI/Classes/PHPExcel.php' (include_path='.:/opt/cpanel/ea-php70/root/usr/share/pear') in /home/cancrm1/public_html/phoneup/excelReports/allcallexcel.php on line 86
+[03-Feb-2018 15:05:47 Asia/Calcutta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/cancrm1/public_html/phonup/includes/common_function.php on line 362
+[03-Feb-2018 15:05:47 Asia/Calcutta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/cancrm1/public_html/phonup/includes/common_function.php on line 362
+[03-Feb-2018 15:05:47 Asia/Calcutta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/cancrm1/public_html/phonup/includes/common_function.php on line 362
+[03-Feb-2018 15:05:47 Asia/Calcutta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/cancrm1/public_html/phonup/includes/common_function.php on line 362
+[03-Feb-2018 15:05:47 Asia/Calcutta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/cancrm1/public_html/phonup/includes/common_function.php on line 362
+[03-Feb-2018 15:05:47 Asia/Calcutta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/cancrm1/public_html/phonup/includes/common_function.php on line 362
+[03-Feb-2018 15:10:46 Asia/Calcutta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/cancrm1/public_html/phonup/includes/common_function.php on line 362
+[03-Feb-2018 15:10:46 Asia/Calcutta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/cancrm1/public_html/phonup/includes/common_function.php on line 362
+[03-Feb-2018 15:10:46 Asia/Calcutta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/cancrm1/public_html/phonup/includes/common_function.php on line 362
+[03-Feb-2018 15:10:46 Asia/Calcutta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/cancrm1/public_html/phonup/includes/common_function.php on line 362
+[03-Feb-2018 15:10:46 Asia/Calcutta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/cancrm1/public_html/phonup/includes/common_function.php on line 362
+[03-Feb-2018 15:10:46 Asia/Calcutta] PHP Warning:  mysqli_fetch_array() expects parameter 1 to be mysqli_result, boolean given in /home/cancrm1/public_html/phonup/includes/common_function.php on line 362
+[09-Feb-2018 15:27:39 Asia/Calcutta] PHP Fatal error:  Uncaught PHPExcel_Exception: Invalid cell coordinate 02 in /home/cancrm1/public_html/phonup/ExcelExportAPI/Classes/PHPExcel/Cell.php:594
+Stack trace:
+#0 /home/cancrm1/public_html/phonup/ExcelExportAPI/Classes/PHPExcel/Worksheet.php(1218): PHPExcel_Cell::coordinateFromString('02')
+#1 /home/cancrm1/public_html/phonup/ExcelExportAPI/Classes/PHPExcel/Worksheet.php(1178): PHPExcel_Worksheet->createNewCell('02')
+#2 /home/cancrm1/public_html/phonup/ExcelExportAPI/Classes/PHPExcel/Worksheet.php(1085): PHPExcel_Worksheet->getCell('02')
+#3 /home/cancrm1/public_html/phonup/excelReports/inventory_report.php(108): PHPExcel_Worksheet->setCellValue('02', 'Test ASP')
+#4 {main}
+  thrown in /home/cancrm1/public_html/phonup/ExcelExportAPI/Classes/PHPExcel/Cell.php on line 594
